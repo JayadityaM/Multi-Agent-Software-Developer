@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Environment Variables
+.env
+.DS_Store
+
+# Streamlit / LangGraph Checkpoints
+checkpoints.sqlite
+checkpoints.sqlite-shm
+checkpoints.sqlite-wal
+.pytest_cache/
